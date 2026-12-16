@@ -2,6 +2,8 @@
 
 [Play Patch Garden in your browser](https://mavropoulouu-bit.github.io/patch-garden/)
 
+<img width="1280" height="720" alt="Patch Garden start screen on a pink Pocket Bloom handheld" src="https://github.com/user-attachments/assets/3e02f282-0879-4679-81fa-f46ea6bb25ca" />
+
 A small retro-inspired, turn-based browser game. A glitch has corrupted the terminals in a digital garden. Explore the grid, collect patches, match them to the terminals and avoid the moving bugs. Each repaired terminal grows back into a pixel flower.
 
 ## Play
