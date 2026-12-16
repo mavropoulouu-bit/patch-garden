@@ -1,0 +1,29 @@
+﻿*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:18px 0 34px;background-color:#f8f2de;background-image:linear-gradient(90deg,#97bfb542 50%,transparent 50%),linear-gradient(#97bfb542 50%,transparent 50%);background-size:46px 46px;font:bold 14px 'Courier New',monospace;color:#793a55}
+main{width:min(94vw,66svh,620px);min-width:min(94vw,350px);container-type:inline-size;padding:0 min(4vw,2.7svh,25px);background:linear-gradient(125deg,#ffd2df,#ffabc9 58%,#f194b5);border:2px solid #ac647b;border-radius:8% 8% 16% 8% / 6% 6% 11% 6%;box-shadow:inset 3px 4px 3px #fff9,inset -4px -5px 5px #bf557752,0 3px #e787a9,0 6px #9f536c,0 13px #d77999,0 15px #9b576a,9px 24px 19px #52323655}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation;user-select:none}button:focus-visible{outline:3px solid #ffdc72;outline-offset:2px}
+header,footer,.hud,.controls,.middle,.actions,label,.words{display:flex;align-items:center;justify-content:center}
+header{height:11cqw;font-size:2.35cqw;gap:1cqw;padding:0 2cqw;letter-spacing:.04em}
+header i{width:2cqw;height:2cqw;background:#deff9e;border-radius:50%;box-shadow:0 0 0 2px #ad7186,0 0 6px 3px #eeff92}
+h1{margin:auto;font:italic 1000 5cqw Georgia,serif;letter-spacing:-.06em;text-shadow:0 1px #fff8}
+#sound{padding:2cqw 0;text-transform:uppercase}
+.glass{background:#211c35;border:2.7cqw solid #43354f;border-radius:5cqw;box-shadow:0 2px 2px #fff9,0 -2px 2px #9d516c,inset 0 0 0 3px #19172c;color:#fff4db;overflow:hidden}
+.hud{font-size:2.6cqw;gap:1.5cqw;height:7cqw;color:#c3b4df}
+b{color:#fff3dc}#hearts{margin:auto;color:#ff93b9;font-size:3cqw}
+.screen{position:relative;aspect-ratio:3/2}
+canvas,#overlay,.screen:after{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.screen:after{content:'';pointer-events:none;background:repeating-linear-gradient(#10092110 0 1px,transparent 1px 3px);box-shadow:inset 0 2px 6px #17112566}
+[hidden]{display:none!important}.words{position:relative;height:100%;flex-direction:column;text-align:center;padding:2cqw 5cqw 10cqw;gap:2cqw;font-size:3cqw;text-shadow:1px 2px #30214e;background:#23163777}
+h2,p{margin:0}h2{font-size:5cqw}small{font-size:2.6cqw}.intro h2,.intro small{display:none}.intro .words{justify-content:flex-start;padding-top:30cqw;background:none}
+#main-action{background:#ffdf89;color:#452747;text-transform:uppercase;padding:1.3cqw 3cqw;box-shadow:0 1cqw #412547,0 0 0 .6cqw #412547;letter-spacing:.06em;font-size:3.3cqw}
+#moves{margin:auto}#message{font-size:2.55cqw;text-align:center;min-height:6.5cqw;color:#92e2cc;padding:0 1cqw}
+.controls{height:35cqw;justify-content:space-between;padding:1cqw 2cqw 0}
+.pad{display:grid;grid-template:repeat(3,10cqw)/repeat(3,10cqw);filter:drop-shadow(0 1cqw #251f33) drop-shadow(0 .6cqw .5cqw #873b5a88)}
+.pad button,.pad:before{background:#4b405e;color:#a698b7;font-size:4cqw;border-radius:1cqw}
+.pad:before{content:'';grid-area:2/2;margin:-1cqw;background:radial-gradient(#382f4a 30%,#504462 36%,#4b405e 50%)}
+[data-dir=up]{grid-area:1/2}[data-dir=left]{grid-area:2/1}[data-dir=down]{grid-area:3/2}[data-dir=right]{grid-area:2/3}
+.actions{gap:2cqw;transform:translateY(-1cqw)}label,.middle{flex-direction:column;gap:2.5cqw;text-transform:uppercase;font-size:2.5cqw}
+label:first-child{transform:translateY(4cqw)}label:last-child{transform:translateY(-3cqw)}
+.actions button{width:14cqw;aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#ff80a6,#de366e);box-shadow:inset 1px 2px 2px #fff8,0 1cqw #9a2654,0 .6cqw 0 1cqw #ce7596,0 1cqw 0 1cqw #ffcade;color:#fff0eb;font:bold 6cqw Arial;text-shadow:0 2px #b22755}
+.middle{gap:5cqw}.speaker{width:14cqw;height:7cqw;background:repeating-linear-gradient(90deg,#9f4869 0 1cqw,#ffccda 1cqw 1.4cqw,transparent 1.4cqw 3cqw);transform:skew(-14deg)}
+#restart{text-transform:uppercase}#restart:before{content:'';display:block;width:12cqw;height:4cqw;border-radius:4cqw;background:#876781;box-shadow:0 .7cqw #553952,inset 0 1px #fffc;margin:0 auto 2cqw}
+button:active:enabled{translate:0 .7cqw;filter:brightness(.88)}footer{font-size:2.4cqw;padding-bottom:4cqw}
