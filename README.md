@@ -1,4 +1,6 @@
-﻿# Patch Garden
+# Patch Garden
+
+[Play Patch Garden in your browser](https://mavropoulouu-bit.github.io/patch-garden/)
 
 A small retro-inspired, turn-based browser game. A glitch has corrupted the terminals in a digital garden. Explore the grid, collect patches, match them to the terminals and avoid the moving bugs. Each repaired terminal grows back into a pixel flower.
 
@@ -33,13 +35,3 @@ Use the directional pad on any screen.
 | `style.css` | Responsive arcade-style interface |
 | `engine.js` | Level layouts, movement, collision detection, patch collection and scoring |
 | `game.js` | Canvas rendering, keyboard/touch controls, sound and score storage |
-| `tests/engine.test.js` | Tests for the game logic |
-
-## Run the logic tests
-
-```bash
-node tests/engine.test.js
-```
-
-The game uses the Canvas 2D API, plain JavaScript, and CSS. The game rules are separated from the browser rendering so they can be tested independently.
-
